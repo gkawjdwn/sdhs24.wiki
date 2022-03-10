@@ -10,6 +10,7 @@ page_사대부고1
 #  참고 자료들
 
 * [위키피디아 정보](https://ko.wikipedia.org/wiki/%EC%A0%95%EB%B3%B4)
+* [몬스타엑스 아이엠](https://namu.wiki/w/%EC%95%84%EC%9D%B4%EC%97%A0)
 * [SW 교육 포탈 EBS 이솦](https://www.ebssw.kr/)
 
 # 수업 자료들
